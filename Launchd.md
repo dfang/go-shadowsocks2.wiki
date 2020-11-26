@@ -21,7 +21,13 @@ you may change log path
 <string>/usr/local/var/go-shadowsocks2/</string>
 ```
 
-
+```
+plutil -lint  ~/Library/LaunchAgents/com.shadowsocks.go-shadowsocks2.plist
+launchctl unload com.shadowsocks.go-shadowsocks2.plist
+launchctl load -w com.shadowsocks.go-shadowsocks2.plist
+launchctl start ~/Library/LaunchAgents/com.shadowsocks.go-shadowsocks2.plist
+ps aux | grep go-shadowsocks2
+```
 
 #### links
 
